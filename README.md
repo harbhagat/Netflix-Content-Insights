@@ -1,5 +1,3 @@
-# Netflix-Content-Insights
-Exploratory Data Analysis on Netflix titles dataset (EDA + Feature Engineering + Visual Insights)
 # 🎬 Netflix Content Insights (EDA Project)
 
 This project explores Netflix's titles dataset to uncover trends in content types, release patterns, and viewer metrics.
